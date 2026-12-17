@@ -15,7 +15,7 @@ from tensorflow.keras.layers import Embedding, LSTM, Dense, Dropout
 from sklearn.model_selection import train_test_split
 
 # Load dataset
-df = pd.read_csv(r"C:/Users/vicky/Documents/Bert_sentiment_analyser/Data/IMDB.csv")
+df = pd.read_csv("data/IMDB.csv")
 df['sentiment'] = df['sentiment'].map({"positive": 1, "negative": 0})
 
 # Tokenization & Padding
